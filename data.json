@@ -1,5 +1,5 @@
 {
- "last_refresh_utc": "2026-12-06T21:26:03+00:00",
+ "last_refresh_utc": "2026-12-08T03:06:56+00:00",
  "mode": "live",
  "series_ok": 8,
  "series_total": 10,
@@ -131,7 +131,7 @@
     6.6844
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-10-01"
   },
   "usdcny_d": {
@@ -281,7 +281,7 @@
     6.6643
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-11-23"
   },
   "reer": {
@@ -387,7 +387,7 @@
     92.92
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-10"
   },
   "cpi_cn_idx": {
@@ -469,7 +469,7 @@
     134.145329
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-10"
   },
   "cpi_us_idx": {
@@ -549,7 +549,7 @@
     337.476
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-10-01"
   },
   "pol_cn": {
@@ -681,7 +681,7 @@
     3.0
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-11"
   },
   "pol_us": {
@@ -813,7 +813,7 @@
     3.875
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-11"
   },
   "gdp": {
@@ -1023,7 +1023,7 @@
     3.482385620113452
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-06T21:26:03+00:00",
+   "fetched_utc": "2026-12-08T03:06:56+00:00",
    "latest_obs_date": "2026-06-01"
   },
   "cpi_cn_yoy": {
