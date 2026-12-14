@@ -1,5 +1,5 @@
 {
- "last_refresh_utc": "2026-12-13T05:19:57+00:00",
+ "last_refresh_utc": "2026-12-14T04:31:52+00:00",
  "mode": "live",
  "series_ok": 4,
  "series_total": 10,
@@ -407,7 +407,7 @@
     92.92
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-13T05:19:57+00:00",
+   "fetched_utc": "2026-12-14T04:31:52+00:00",
    "latest_obs_date": "2026-10"
   },
   "cpi_cn_idx": {
@@ -489,7 +489,7 @@
     134.145329
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-13T05:19:57+00:00",
+   "fetched_utc": "2026-12-14T04:31:52+00:00",
    "latest_obs_date": "2026-10"
   },
   "cpi_us_idx": {
@@ -704,7 +704,7 @@
     3.0
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-13T05:19:57+00:00",
+   "fetched_utc": "2026-12-14T04:31:52+00:00",
    "latest_obs_date": "2026-11"
   },
   "pol_us": {
@@ -836,7 +836,7 @@
     3.875
    ],
    "status": "ok",
-   "fetched_utc": "2026-12-13T05:19:57+00:00",
+   "fetched_utc": "2026-12-14T04:31:52+00:00",
    "latest_obs_date": "2026-11"
   },
   "gdp": {
