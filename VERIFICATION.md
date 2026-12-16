@@ -1,6 +1,6 @@
 # Verification report
 
-Generated 2026-12-16 06:48 UTC; data refresh mode: live; last refresh: 2026-12-16T06:44:06+00:00
+Generated 2026-12-16 21:56 UTC; data refresh mode: live; last refresh: 2026-12-16T21:52:33+00:00
 
 ## 1. Automated checks (every series)
 
