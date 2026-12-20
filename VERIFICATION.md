@@ -1,21 +1,21 @@
 # Verification report
 
-Generated 2026-12-19 17:51 UTC; data refresh mode: live; last refresh: 2026-12-19T17:46:59+00:00
+Generated 2026-12-20 17:56 UTC; data refresh mode: live; last refresh: 2026-12-20T17:52:50+00:00
 
 ## 1. Automated checks (every series)
 
 | Series | Status | Obs | Latest obs | Age (days) | Latest value | In plausible range | Fresh enough |
 |---|---|---|---|---|---|---|---|
-| usdcny_d | stale | 76 | 2026-12-04 | 15 | 6.67 | yes | no (stale) |
-| usdcny_m | stale | 59 | 2026-11-01 | 48 | 6.667 | yes | yes |
-| reer | ok | 47 | 2026-11 | 21 | 93.71 | yes | yes |
-| cpi_cn_yoy | ok | 22 | 2026-10 | 52 | 0.7 | yes | yes |
-| cpi_us_yoy | stale | 21 | 2026-11 | 21 | 3.73 | yes | yes |
-| pol_cn | ok | 59 | 2026-11 | 21 | 3 | yes | yes |
-| pol_us | ok | 59 | 2026-11 | 21 | 3.875 | yes | yes |
-| gdp | stale | 14 | 2028 | -740 | 4 | yes | yes |
-| ca | stale | 14 | 2028 | -740 | 3.9 | yes | yes |
-| reserves | stale | 54 | 2026-06-01 | 201 | 3.482 | yes | yes |
+| usdcny_d | stale | 76 | 2026-12-04 | 16 | 6.67 | yes | no (stale) |
+| usdcny_m | stale | 59 | 2026-11-01 | 49 | 6.667 | yes | yes |
+| reer | ok | 47 | 2026-11 | 22 | 93.71 | yes | yes |
+| cpi_cn_yoy | ok | 22 | 2026-10 | 53 | 0.7 | yes | yes |
+| cpi_us_yoy | stale | 21 | 2026-11 | 22 | 3.73 | yes | yes |
+| pol_cn | ok | 59 | 2026-11 | 22 | 3 | yes | yes |
+| pol_us | ok | 59 | 2026-11 | 22 | 3.875 | yes | yes |
+| gdp | stale | 14 | 2028 | -739 | 4 | yes | yes |
+| ca | stale | 14 | 2028 | -739 | 3.9 | yes | yes |
+| reserves | stale | 54 | 2026-06-01 | 202 | 3.482 | yes | yes |
 
 ## 2. Internal consistency
 
